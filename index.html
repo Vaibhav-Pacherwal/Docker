@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Home Page</title>
+    </head>
+    <body>
+        <h1>Hi User, Welcome to our App!</h1>
+        <p>You can sign up to the platform to access all important notifications.</p>
+
+        <div class="container">
+            <form action="/addUser" method="post" id="signUpForm">
+                <div class="field">
+                    <label for="email">Email: </label>
+                    <input type="text" placeholder="johndoe@email.com" name="email" id="email">
+                </div>
+
+                <div class="field">
+                    <label for="username">Username: </label>
+                    <input type="text" placeholder="John Doe" name="username" id="username">
+                </div>
+
+                <div class="field">
+                    <label for="password">Password: </label>
+                    <input type="password" placeholder="*****" name="password" id="password">
+                </div>
+
+                <button>Sign Up</button>
+            </form>
+        </div>
+    </body>
+</html>
